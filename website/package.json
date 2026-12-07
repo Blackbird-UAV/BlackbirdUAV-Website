@@ -37,7 +37,7 @@
     "@types/react": "19.3.3",
     "eslint": "^10.16.0",
     "eslint-config-next": "^16.4.6",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "rimraf": "^6.1.4"
   },
   "overrides": {
