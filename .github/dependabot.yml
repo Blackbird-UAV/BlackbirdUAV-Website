@@ -15,6 +15,11 @@ updates:
       interval: "weekly"
     cooldown:
       default-days: 5
+    # GitHub's default keeps at most 5 of these PRs open and skips any other
+    # update without a word until a later run has room: weekly runs found 6
+    # to 12 updates on Oct 9, Nov 9, Nov 16 and Dec 7 2026 and opened 5 each
+    # time, so sharp 0.35.6 got no PR on Dec 7. Each group counts as one.
+    open-pull-requests-limit: 10
     # One PR per set of packages that move together. Separate PRs for react
     # or @mantine/* packages each fail CI (#278, #286, #287, #288).
     groups:
