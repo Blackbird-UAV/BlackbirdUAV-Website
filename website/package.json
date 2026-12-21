@@ -32,7 +32,7 @@
     "sharp": "^0.35.6"
   },
   "devDependencies": {
-    "@lhci/cli": "^0.16.1",
+    "@lhci/cli": "^0.17.0",
     "@types/node": "26.6.11",
     "@types/react": "19.3.4",
     "eslint": "^10.16.0",
