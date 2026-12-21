@@ -24,7 +24,7 @@
     "@mantine/core": "^9.9.1",
     "@mantine/hooks": "^9.7.1",
     "@next/third-parties": "^16.5.2",
-    "@tabler/icons-react": "^3.57.0",
+    "@tabler/icons-react": "^3.59.0",
     "motion": "^15.0.2",
     "next": "^16.5.2",
     "react": "^19.3.1",
