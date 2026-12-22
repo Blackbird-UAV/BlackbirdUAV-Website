@@ -111,13 +111,16 @@ export default function Home () {
   // The clouds part as the page scrolls. Their transforms are written
   // straight to the DOM, so scrolling doesn't re-render the page, and
   // browsers fire scroll events at most once a frame. With reduced motion
-  // they stay put.
+  // they stay put. The images are read once here because React clears the
+  // refs before it removes these listeners when the page is left.
   useEffect(() => {
+    const cloudLeft = cloudLeftRef.current
+    const cloudRight = cloudRightRef.current
     const query = window.matchMedia(REDUCED_MOTION)
     const update = () => {
       const offset = query.matches ? 0 : window.scrollY * 0.4
-      cloudLeftRef.current.style.transform = `translateX(${-offset}px)`
-      cloudRightRef.current.style.transform = `translateX(${offset}px)`
+      cloudLeft.style.transform = `translateX(${-offset}px)`
+      cloudRight.style.transform = `translateX(${offset}px)`
     }
     update()
     window.addEventListener('scroll', update, { passive: true })
