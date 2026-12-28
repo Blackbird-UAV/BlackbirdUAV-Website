@@ -38,7 +38,7 @@
     "eslint": "^10.17.0",
     "eslint-config-next": "^16.5.2",
     "globals": "^17.15.0",
-    "rimraf": "^6.1.5"
+    "rimraf": "^6.1.6"
   },
   "overrides": {
     "tmp": "^0.2.7",
