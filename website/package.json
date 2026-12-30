@@ -23,10 +23,10 @@
     "@fortawesome/react-fontawesome": "^3.3.1",
     "@mantine/core": "^9.9.1",
     "@mantine/hooks": "^9.7.1",
-    "@next/third-parties": "^16.5.2",
+    "@next/third-parties": "^16.5.3",
     "@tabler/icons-react": "^3.61.0",
     "motion": "^15.0.3",
-    "next": "^16.5.2",
+    "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sharp": "^0.35.6"
@@ -36,7 +36,7 @@
     "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "eslint": "^10.17.0",
-    "eslint-config-next": "^16.5.2",
+    "eslint-config-next": "^16.5.3",
     "globals": "^17.15.0",
     "rimraf": "^6.1.6"
   },
